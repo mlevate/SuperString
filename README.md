@@ -1,2 +1,2 @@
 # SuperString
-The iteration loop for production ML/AI systems. Observe, change, evaluate it, ship. On your tools.
+The iteration loop for production ML/AI systems. Observe, change, evaluate, ship. On your tools and infrastructure.
